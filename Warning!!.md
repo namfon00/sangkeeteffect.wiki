@@ -10,16 +10,47 @@
 ห้ามเปลี่ยนที่อยู่ของไฟล์ หรือ โฟรเดอร์ตามรายการที่มี*โดยเด็ดขาดต่อไปนี้!!
 ```
 sangkeeteffect
-|-admin_templates*
-  |
+│   .DS_Store
+│   main_app.py*
+│   README.md
+│   requirements.txt*
+│
+│
+├───admin_templates*
+│       admin-config.txt*
+│       admin-edit-dataSound.txt*
+│       admin-edit-dataSoundRow.txt*
+│       admin-edit-editSoundData.txt*
+│       admin-edit-textarea.txt*
+│       admin-edit.txt*
+│       admin-login-wrongToken.txt*
+│       admin-login.txt*
+│       admin-tem.txt*
+│       admin-welcome-showNgrokLink.txt*
+│       admin-welcome.txt*
+│
+├───data*
+│   │   config.json*
+│   │   sound_data.json*
+│   │
+│   └───sound*
+│
+│
+├───modules*
+│   │   CheckRequireFile.py*
+│   │   KhunSangkeetE_Admin.py*
+│   │   KhunSangkeetE_User.py*
+│   │
+│
+└───templates*
+        404.html
+        add_sound.html
+        home.html
+        info.html
 
 ```
-* ไฟล์ที่ต้องมี
-โปรดตรวจสอบให้มั่นใจว่ามีไฟล์ดั่งต่อไปนี้ โดยในไฟล์นั้นๆต้องมีข้อมูลอยู่
-```
 
-```
+
 # ฟังก์ชั่น
-+ ฟังก์ชั่นNgrok ไม่สามารถใช้ได้บนMac OS
 + ฟังก์ชั่นNgrok ต้องใส่ Ngrok Token(หาได้จาก https://dashboard.ngrok.com/) จึงจะใช้งานได้
   
