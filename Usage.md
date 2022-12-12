@@ -1,3 +1,24 @@
+# ส่วนผู้ใช้
+## เมื่อเข้าสู่ web app
+![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/U1.png)
+ จะเจอหน้าหลักซึ่งในหน้าหลักจะมี effect เสียงทั้งหมดซึ่งสามารถเล่นเสียง effect ได้ด้วยการกด `(1)` และสามารถดูข้อมูลเสียงได้จากการกด icon ตัว i `(2)`มีแถบเมนูเพื่อนำไปยัง `(3)` หน้าต่างๆของ app ได้แก่หน้าหลัก หน้าเพิ่มเสียง และหน้าค้นหาจากการกดค้นหา 
+## หน้าเพิ่มเสียง
+![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/U2.png)
+![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/U3.png)
+  ### การเพิ่มเสียง effect
+   - ใส่ชื่อเสียง `(1)`
+   - เลือกไฟล์เสียงที่ต้องการเพิ่ม `(2)`
+   - ใส่คำอธิบายเสียง `(3)`
+   - กดส่ง `(4)`
+## วิธี search 
+![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/U4.png)
+ กรอก keyword `(1)` ของคำที่ต้องการจะค้นหาแล้วกด icon แว่นขยาย `(2)` หรือกด enter เพื่อค้นหา 
+## วิธีโหลดเสียง
+![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/U5.png)
+ กด icon รูปตัว i เพื่อเข้าหน้าข้อมูลเสียงเมื่อเลื่อนลงมาข้างล่างจะเจอปุ่มยาวสีฟ้าที่มี icon ดาวน์โหลด `(1)` ให้ดาวน์โหลดเสียงไปใช้ได้เลย
+
+
+
 # ส่วนผู้ดูแล
 ## การรับ Token สำหรับเข้าสู่ระบบ
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a6.png)
@@ -70,6 +91,7 @@
 การตรวจปัญหาทำได้โดยการกดปุ่มCheckโดยจะตรวจสอบเฉพาะสิ่งที่สนในโดยใช้ปุ่มCheckที่อยู่Columnท้ายสุด`(1)` หรือตรวจสอบทุกหัวข้อที่มีก็ำด้โดยใช้ปุ่มCheck All Topic`(2)`ก็ได้
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a16.png)
 เมื่อกดตรวจสอบแล้วผลการตรวจจะอยู่ในResult Box`(3)`บริเวณด้านล่างCheck Error Box
+
 
 # เพิ่มเติม
 ## ความต้องการของระบบ
