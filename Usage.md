@@ -22,11 +22,11 @@
 # ส่วนผู้ดูแล
 ## การรับ Token สำหรับเข้าสู่ระบบ
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a6.png)
-สามารถรับได้จากเทอมินอล โดยสังเกตุได้ทีตัวอักขระสีฟ้าในเทอมินอล`(1)`
+สามารถรับได้จากTerminal โดยสังเกตุได้ทีตัวอักขระสีฟ้าในTerminal `(1)`
 
 ## การ Login
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a1.png)
-นำโทเค็นที่ได้จากเทอมินอลมาใส่ในช่องโทเค็น`(1) `จากนั้นกดที่ปุ่มล็อกอิน`(2)`เพื่อเข้าสู่ระบบ
+นำTokenที่ได้จากTerminal มาใส่ในช่องToken`(1) `จากนั้นกดที่ปุ่มล็อกอิน`(2)`เพื่อเข้าสู่ระบบ
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a2.png)
 เมื่อกดเข้าสู่ระบบแล้วจะมีPopUp Captchaขึ้นให้กดยืนยัน`(3)` จากนั้นกดที่ปุ่มOk`(4)`
 
@@ -38,7 +38,7 @@
 
 ## หน้าHome
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a4.png)
-เมื่อเข้าสู่ระบบสำเร็จแล้วจะเข้ามาสู่หน้าHomeของส่วนควบโดยจะมีSide Bar`(1)`สำหรับลิงค์ไปยังเครื่องมือต่างๆของส่วนควบคุม
+เมื่อเข้าสู่ระบบสำเร็จแล้วจะเข้ามาสู่หน้าHomeของส่วนควบโดยจะมีSide Bar`(1)`สำหรับลิงก์ไปยังเครื่องมือต่างๆของส่วนควบคุม
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a5.png)
 เมื่อเลื่อนลงจะพบกล่องสำหรับแสดงหัวข้อของเครื่องมือต่างๆที่มีของส่วนควบคุม`(2)`และกล่องแสดงบัญชีGithub ของผู้จัดทำ`(3)`
 
@@ -50,11 +50,11 @@
 
 ผู้ดูแลสามารถเลือกไฟล์ที่จะแสดงเป็นหน้าHomeของส่วนผู้ใช้ได้โดยกรอกชื่อไฟล์ในช่อง**Home**`(3)`, เลือกไฟล์ที่จะแสดงเป็นหน้าเพิ่มเสียงได้โดยกรอกชื่อไฟล์ในช่อง**Add Sound**`(4)`, เลือกไฟล์ที่จะแสดงเป็นหน้าแสดงรายละเอียดเสียงได้โดยกรอกชื่อไฟล์ในช่อง**Info**`(5)` และ หน้าหาไฟล์ในพบ404 Error ได้ที่ช่อง **404**`(6)`
 
-**หมายเหตุชื่อไฟล์ที่จะใส่ทั้งหมดจะต้องอยู่ในโฟรเดอร์`Templates`เท่านั้น
+**หมายเหตุชื่อไฟล์ที่จะใส่ทั้งหมดจะต้องอยู่ในโฟลเดอร์`Templates`เท่านั้น
 
 #### การใช้งานโหมดต่างๆในConfig
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a8.png)
-ผู้ดุแลลสามารถเลือกโหมดการเก็บข้อมูลได้ว่าจะต้องการเก็บข้อมูลแบบ **Local Storage**(เก็บข้อมูลภายในเครื่อง)`(7)` หรือ แบบ **Storage With GSheet**(จะใช้Google Fromรับข้อมูลและใช้Google Sheetในการเก็บข้อมูล)`(8)`
+ผู้ดูแลสามารถเลือกโหมดการเก็บข้อมูลได้ว่าจะต้องการเก็บข้อมูลแบบ **Local Storage**(เก็บข้อมูลภายในเครื่อง)`(7)` หรือ แบบ **Storage With GSheet**(จะใช้Google Fromรับข้อมูลและใช้Google Sheetในการเก็บข้อมูล)`(8)`
 
 **หมายเหตุโหมดการเก็บข้อมูลสามารถเลือกได้ที่ละโหมด
 
@@ -88,9 +88,10 @@
 ## การตรวจหาปัญหา
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a14.png)
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a15.png)
-การตรวจปัญหาทำได้โดยการกดปุ่มCheckโดยจะตรวจสอบเฉพาะสิ่งที่สนในโดยใช้ปุ่มCheckที่อยู่Columnท้ายสุด`(1)` หรือตรวจสอบทุกหัวข้อที่มีก็ำด้โดยใช้ปุ่มCheck All Topic`(2)`ก็ได้
+การตรวจปัญหาทำได้โดยการกดปุ่มCheckโดยจะตรวจสอบเฉพาะสิ่งที่สนใจโดยใช้ปุ่มCheckที่อยู่Columnท้ายสุด`(1)` หรือตรวจสอบทุกหัวข้อที่มีก็ได้โดยใช้ปุ่มCheck All Topic`(2)`ก็ได้
 ![img](https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%A1%E0%B8%B7%E0%B8%AD/image/a16.png)
 เมื่อกดตรวจสอบแล้วผลการตรวจจะอยู่ในResult Box`(3)`บริเวณด้านล่างCheck Error Box
+
 
 
 # เพิ่มเติม
