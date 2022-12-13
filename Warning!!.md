@@ -1,3 +1,7 @@
+<div align="center">
+ <img width="200px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Warning.svg/2219px-Warning.svg.png" />
+</div>
+
 # ความต้องการ
 * python 3.10 ++
 * fastapi == 0.86.0
