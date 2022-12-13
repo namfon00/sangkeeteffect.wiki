@@ -28,6 +28,7 @@ sangkeeteffect
 │       admin-tem.txt*
 │       admin-welcome-showNgrokLink.txt*
 │       admin-welcome.txt*
+│       admin-checkError.txt*
 │
 ├───data*
 │   │   config.json*
