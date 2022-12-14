@@ -1,4 +1,9 @@
 Welcome to the sangkeeteffect wiki!
+<div align="center">
+ <img src="https://raw.githubusercontent.com/namfon00/sangkeeteffect/main/logo/logoagain.png" width="300px" />
+ <br/>
+ <h1>สังคีตเอฟเฟกต์ | Sangkeeteffect</h1>
+</div>
 
 ![Uploading.png…](https://media.discordapp.net/attachments/1037668191335362574/1052481817049047091/2565-12-14_14.05.46.png?width=1754&height=1036)
 # สังคีตเอฟเฟกต์คืออะไร ?
